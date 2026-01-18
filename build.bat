@@ -1,0 +1,2 @@
+pyinstaller SMTrim.spec
+pause
